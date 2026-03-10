@@ -6,5 +6,5 @@ services:
 		image: nginx:alpine
 		container_name: meu-site-nginx
 		ports:
-			- "8080"
+			- "8081:80"
 		restart: always
